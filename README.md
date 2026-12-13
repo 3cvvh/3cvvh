@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <img src="All Out Attack Persona GIF.gif" width="420" alt="Coding Animation" />
+  <img src="animationPersona5.gif" width="420" alt="Coding Animation" />
 </div>
 
 <p align="center"><i>"A system is only as strong as the logic of its creator."</i></p>
